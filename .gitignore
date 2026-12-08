@@ -1,0 +1,3 @@
+# Ignore Swap and Vim files
+*.swp
+*.vim
